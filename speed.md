@@ -20,4 +20,4 @@ Mitigation (and debugging) strategies:
 
 Lastly: reasonably often, it's not your code that is the biggest culprit, it is the library itself. There are known issues in the `Monoidal` and `Bicategory` hierarchy that have not yet been fixed. PRs for these would be most welcome.
 
-It's also good to read [NAD's AIM 32 notes](https://www.cse.chalmers.se/~nad/publications/danielsson-aim32-talk.txt) on efficiency.
+It's also good to read [NAD's AIM 32 notes](https://www.cse.chalmers.se/~nad/publications/danielsson-aim32-talk.txt) on efficiency and the [Performance Debugging](https://agda.readthedocs.io/en/v2.6.3/tools/performance.html) section of the manual.
