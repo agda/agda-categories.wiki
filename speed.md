@@ -19,3 +19,5 @@ Mitigation (and debugging) strategies:
 7. For long equational proofs, some sub-expressions might take .5 seconds to typecheck -- but they appear 25 times in your proof... Agda doesn't go hash-consing or anything like that. It's quite well-known to do the opposite (`let` bindings get splayed out, the horror!). Go ahead and give names (and types) to oft repeated intermediate expressions (via `where` not `let`, of course).
 
 Lastly: reasonably often, it's not your code that is the biggest culprit, it is the library itself. There are known issues in the `Monoidal` and `Bicategory` hierarchy that have not yet been fixed. PRs for these would be most welcome.
+
+It's also good to read [NAD's AIM 32 notes](https://www.cse.chalmers.se/~nad/publications/danielsson-aim32-talk.txt) on efficiency.
